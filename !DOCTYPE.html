@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>JavaScript String Methods</h2>
+
+<p>Search a string for "doing", display the position of the match and replace 
+the word "how are" with "how are you" and display</p>
+
+<p id="search_result"></p>
+<p id="replace_result"></p>
+<p id="string_display"></p>
+<p id="string_result"></p>
+
+<script>
+
+    var str = "hello how are doing for the day";
+
+    // 1. Search the position of "doing"
+    var search_position = str.search("doing");
+
+    // 2. Replace "how are" with "how are you"
+    var txt = str.replace("how are", "how are you");
+
+    // 3. Values
+    var x = 70;
+    var y = 90;
+
+    // Display search result
+    document.getElementById("search_result").innerHTML = search_position;
+
+    // Display replaced string
+    document.getElementById("replace_result").innerHTML = txt;
+
+    // Display original string
+    document.getElementById("string_display").innerHTML = "Original string: " + str;
+
+    // 4. Concatenate x and y → "7090"
+    document.getElementById("string_result").innerHTML = String(x) + String(y);
+
+</script>
+
+</body>
+</html>
